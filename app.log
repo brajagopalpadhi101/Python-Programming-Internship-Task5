@@ -1,0 +1,9 @@
+2026-08-28 20:32:45,115 - INFO - Added expense: 2026-08-28, Food, Lunch, 150.0
+2026-08-28 20:33:03,366 - INFO - Added expense: 2026-08-28, Transport, Bus, 50.0
+2026-08-28 20:33:15,800 - INFO - Added expense: 2026-08-27, Shopping, Notebook, 100.0
+2026-08-28 20:33:23,212 - INFO - Added expense: 2026-08-15, Food, Dinner, 250.0
+2026-08-28 20:41:21,326 - INFO - Generated report. Month=2026-08, Category=None
+2026-08-28 20:45:49,998 - INFO - Generated report. Month=None, Category=Food
+2026-08-28 20:46:03,335 - INFO - Listed all expenses.
+2026-08-28 20:46:17,531 - INFO - Deleted expense with ID: 2
+2026-08-28 20:46:34,649 - INFO - Listed all expenses.
